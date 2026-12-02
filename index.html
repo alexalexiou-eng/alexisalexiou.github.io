@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Electrical and Computer Engineering student portfolio and technical reports.">
+<title>Engineering Portfolio</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#111c2c;--panel2:#152337;--text:#eef3fa;--muted:#a9b9cd;--line:#2c3b50;--accent:#70e1d1;--accent2:#99bcff;--onaccent:#09231f;--shadow:0 12px 40px #0002}
+:root[data-theme=light]{color-scheme:light;--bg:#f4f7fb;--panel:#fff;--panel2:#e8eef6;--text:#17263a;--muted:#52647a;--line:#cbd6e3;--accent:#087b70;--accent2:#2757a4;--onaccent:#fff;--shadow:0 12px 40px #18304a0d}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:95px}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent2);outline-offset:3px}.wrap{max-width:1120px;padding:0 28px;margin:auto}.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:20px}.brand{font-weight:750;display:flex;gap:12px;align-items:center;font-size:15px}.mark{font:700 13px ui-monospace,monospace;border:1px solid var(--line);border-radius:8px;padding:8px;color:var(--accent)}.navlinks{display:flex;align-items:center;gap:24px;color:var(--muted);font-size:14px}.navlinks a:hover,.link:hover{color:var(--accent)}.theme{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 11px;font-size:13px}.hero{padding:76px 0 62px;display:grid;grid-template-columns:1.45fr 1fr;gap:50px;align-items:center}.eyebrow,.mono{font:600 12px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}h1{font-size:clamp(38px,6.3vw,75px);letter-spacing:-.055em;line-height:1.03;margin:20px 0 14px;overflow-wrap:anywhere}h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.035em;line-height:1.2;margin:8px 0 12px}h3{font-size:20px;line-height:1.3;margin:10px 0}.role{font-size:clamp(18px,2.4vw,24px);color:var(--accent2);font-weight:500;line-height:1.4;margin:0 0 18px}.muted{color:var(--muted)}.hero p{max-width:610px}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 15px;border:1px solid var(--line);border-radius:8px;font-size:14px;font-weight:650;background:var(--panel);color:var(--text)}.btn:hover{border-color:var(--accent)}.primary{background:var(--accent);border-color:var(--accent);color:var(--onaccent)}.schematic{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:22px;box-shadow:var(--shadow)}.schematic svg{width:100%;height:auto;display:block;color:var(--accent)}.diagram-foot{border-top:1px solid var(--line);padding-top:15px;margin-top:9px;display:flex;justify-content:space-between;gap:12px;font-size:12px;color:var(--muted)}.section{padding:45px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:20px}.section-head p{margin:0}.toolbar{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin:20px 0}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:7px;padding:7px 12px;font-size:13px}.filter[aria-pressed=true]{color:var(--accent);background:var(--panel);border-color:var(--accent)}.search{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px 13px;max-width:100%;min-width:210px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.project{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:20px;display:flex;flex-direction:column;box-shadow:var(--shadow)}.project-top{display:flex;justify-content:space-between;gap:8px;align-items:center}.project-code{font:600 12px ui-monospace,monospace;color:var(--accent)}.demo{font-size:11px;color:var(--muted);border:1px solid var(--line);padding:2px 6px;border-radius:4px}.project p{color:var(--muted);font-size:14px;margin:6px 0 16px}.tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 16px}.tag{background:var(--panel2);color:var(--accent2);border-radius:5px;font:500 12px/1.4 ui-monospace,monospace;padding:5px 8px;overflow-wrap:anywhere}.project-links{border-top:1px solid var(--line);margin-top:auto;padding-top:14px;display:flex;gap:8px;flex-wrap:wrap}.project-links .btn{font-size:12px;padding:7px 10px}.project-links .muted{font-size:12px}.category{color:var(--muted);font-size:12px;margin:10px 0 0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.info{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px}.info h3{margin-top:0}.info p{margin-bottom:0}.contact-links{display:flex;flex-wrap:wrap;gap:10px}.footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:13px}.footer .wrap{display:flex;justify-content:space-between;gap:12px}.notice{font-size:13px;padding:10px 13px;border-left:2px solid var(--accent);color:var(--muted);background:var(--panel);margin:14px 0}.empty{padding:25px;border:1px dashed var(--line);border-radius:10px;color:var(--muted);grid-column:1/-1}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}[hidden]{display:none!important}@media(max-width:850px){.hero{grid-template-columns:1fr;gap:26px;padding:50px 0}.schematic{max-width:480px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:570px){.wrap{padding:0 18px}.nav{min-height:62px;gap:10px}.navlinks{gap:10px}.navlinks a{display:none}.brand{font-size:13px}.grid,.about-grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column;gap:4px}.search{width:100%}.hero{padding:36px 0}.section{padding:32px 0}.schematic{padding:16px}.footer .wrap{flex-direction:column}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><nav class="wrap nav" aria-label="Main navigation"><a class="brand" href="#home"><span class="mark">E/C</span><span id="nav-name">Engineering Portfolio</span></a><div class="navlinks"><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a><button class="theme" id="theme" type="button">Light mode</button></div></nav></header>
+<main class="wrap" id="home">
+<section class="hero" aria-labelledby="name"><div><div class="eyebrow">Personal portfolio / ECE</div><h1 id="name"></h1><p class="role" id="role"></p><p class="muted" id="intro"></p><div class="actions"><a class="btn primary" href="#projects">Explore projects <span aria-hidden="true">↘</span></a><a class="btn" id="cv" hidden>Download CV</a><a class="btn" href="#contact">Contact</a></div></div><div class="schematic" aria-hidden="true"><div class="mono">01 / Engineering in practice</div><svg viewBox="0 0 320 210" fill="none"><defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="currentColor" opacity=".18"/></pattern></defs><rect x="0" y="14" width="320" height="178" rx="8" fill="url(#dots)"/><g stroke="currentColor" stroke-width="1.5" opacity=".75"><path d="M16 65H62V38H114M16 110H94M16 156H62V178H114M206 38H258V65H304M226 110H304M206 178H258V156H304"/><path d="M114 24H206V192H114Z" opacity=".15"/><rect x="94" y="54" width="132" height="112" rx="9" fill="var(--panel2)"/><rect x="108" y="68" width="104" height="84" rx="5"/><path d="M121 112H136L145 87L159 134L173 94L184 112H200" stroke-width="2.5" stroke-linejoin="round"/><path d="M116 54V43M137 54V43M160 54V43M183 54V43M204 54V43M116 166V177M137 166V177M160 166V177M183 166V177M204 166V177"/><g fill="var(--panel)"><circle cx="16" cy="65" r="4"/><circle cx="16" cy="110" r="4"/><circle cx="16" cy="156" r="4"/><circle cx="304" cy="65" r="4"/><circle cx="304" cy="110" r="4"/><circle cx="304" cy="156" r="4"/></g></g><text x="160" y="146" text-anchor="middle" fill="currentColor" font-size="8" font-family="monospace" letter-spacing="2">ECE / CORE</text></svg><div class="diagram-foot"><span>ANALYZE · DESIGN · BUILD</span><span>Fig. 01</span></div></div></section>
+<section class="section" id="projects" aria-labelledby="projects-title"><div class="section-head"><div><div class="mono">01 / Project archive</div><h2 id="projects-title">Selected projects</h2><p class="muted">Technical reports, academic work and independent projects.</p></div><span class="muted" id="count" aria-live="polite"></span></div><p id="demo-note" class="notice" hidden>Template preview: example projects only. Replace these with your own work before sharing.</p><div class="toolbar"><div id="filters" class="filters" role="group" aria-label="Filter projects"></div><label class="sr" for="search">Search projects</label><input id="search" type="search" class="search" placeholder="Search projects or tools…"></div><div class="grid" id="project-list"></div></section>
+<section class="section" id="about" aria-labelledby="about-title"><div class="mono">02 / Profile</div><h2 id="about-title">About me</h2><div class="about-grid"><article class="info"><h3>Education & interests</h3><div class="muted" id="university"></div><p id="about-text"></p></article><article class="info"><h3>Technical skills</h3><div class="tags" id="skills"></div><p class="muted" id="skills-empty" hidden>Add your own technical skills here.</p></article></div></section>
+<section class="section" id="contact" aria-labelledby="contact-title"><div class="mono">03 / Contact</div><h2 id="contact-title">Get in touch</h2><p class="muted">For professional opportunities, project discussions or collaboration.</p><div class="contact-links" id="contact-links"></div><p id="contact-empty" class="muted" hidden>Contact details have not been added yet.</p></section>
+<noscript><p class="notice">Enable JavaScript to display the project archive and profile.</p></noscript>
+</main><footer class="footer"><div class="wrap"><span id="copyright"></span><a class="link" href="#home">Back to top ↑</a></div></footer>
+<script>
+// ============================================================
+// EDIT HERE / ΕΠΕΞΕΡΓΑΣΟΥ ΜΟΝΟ ΑΥΤΟ ΤΟ ΤΜΗΜΑ
+// Use double quotes around text. Use "" for links you do not have.
+// Upload each PDF/DOCX next to index.html, then use its exact filename.
+// ============================================================
+const PROFILE = {
+  name: "Your Name",
+  role: "Final-year Electrical & Computer Engineering Student",
+  university: "Your University · Department of Electrical & Computer Engineering",
+  intro: "A collection of academic and technical projects from my engineering studies.",
+  about: "Add a short introduction about your engineering interests, academic background and professional goals.",
+  skills: [], // Example: ["MATLAB", "Python", "C/C++"] — add only your actual skills
+  email: "",
+  linkedin: "",
+  github: "",
+  cv: "" // Example: "cv.pdf"
+};
+
+const PROJECTS = [
+  {
+    title: "Power System Analysis",
+    category: "Academic",
+    year: "",
+    description: "Example of a technical report covering power system modelling and simulation.",
+    tools: ["MATLAB", "Simulink"],
+    pdf: "",
+    word: "",
+    code: "",
+    demo: true
+  },
+  {
+    title: "Embedded Systems Project",
+    category: "Personal",
+    year: "",
+    description: "Example of a microcontroller project, including system design and implementation.",
+    tools: ["C/C++", "Microcontrollers"],
+    pdf: "",
+    word: "",
+    code: "",
+    demo: true
+  },
+  {
+    title: "Signal Processing Study",
+    category: "Academic",
+    year: "",
+    description: "Example of a study on digital signal analysis and filtering techniques.",
+    tools: ["Python", "DSP"],
+    pdf: "",
+    word: "",
+    code: "",
+    demo: true
+  }
+];
+// END OF EDITABLE SECTION / ΤΕΛΟΣ ΕΠΕΞΕΡΓΑΣΙΑΣ
+// ============================================================
+const $=id=>document.getElementById(id);
+const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
+function url(value){if(typeof value!=="string"||!value.trim())return null;const v=value.trim();if(/^https?:\/\//i.test(v))return v;if(/^[a-z][a-z\d+.-]*:/i.test(v)||v.startsWith('//')||v.startsWith('\\'))return null;return v;}
+function link(text,value,external=false,download=false){const href=url(value);if(!href)return null;const a=el('a','btn',text);a.href=href;if(external){a.target='_blank';a.rel='noopener noreferrer';}if(download)a.setAttribute('download','');return a;}
+function add(parent,node){if(node)parent.append(node);}
+$('name').textContent=PROFILE.name;$('nav-name').textContent=PROFILE.name;$('role').textContent=PROFILE.role;$('intro').textContent=PROFILE.intro;$('university').textContent=PROFILE.university;$('about-text').textContent=PROFILE.about;$('copyright').textContent='© '+new Date().getFullYear()+' '+PROFILE.name;document.title=PROFILE.name+' | Engineering Portfolio';
+if(url(PROFILE.cv)){$('cv').href=url(PROFILE.cv);$('cv').setAttribute('download','');$('cv').hidden=false;}
+(PROFILE.skills||[]).forEach(s=>$('skills').append(el('span','tag',s)));$('skills-empty').hidden=Boolean(PROFILE.skills?.length);
+if(PROFILE.email){const a=el('a','btn','Email');a.href='mailto:'+PROFILE.email;$('contact-links').append(a);}
+add($('contact-links'),link('LinkedIn ↗',PROFILE.linkedin,true));add($('contact-links'),link('GitHub ↗',PROFILE.github,true));$('contact-empty').hidden=$('contact-links').childElementCount>0;
+let theme='dark';try{const saved=localStorage.getItem('ece-portfolio-theme');if(saved==='light'||saved==='dark')theme=saved;}catch(e){}function setTheme(t){document.documentElement.dataset.theme=t;$('theme').textContent=t==='dark'?'Light mode':'Dark mode';try{localStorage.setItem('ece-portfolio-theme',t);}catch(e){}}setTheme(theme);$('theme').addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'));
+let active='All';const categories=['All',...new Set(PROJECTS.map(p=>p.category).filter(c=>c&&c!=='All'))];for(const c of categories){const b=el('button','filter',c);b.type='button';b.setAttribute('aria-pressed',String(c===active));b.addEventListener('click',()=>{active=c;for(const x of $('filters').children)x.setAttribute('aria-pressed',String(x.textContent===c));render();});$('filters').append(b);}
+$('demo-note').hidden=!PROJECTS.some(p=>p.demo);$('search').addEventListener('input',render);
+function render(){const q=$('search').value.toLowerCase().trim();const list=PROJECTS.map((p,i)=>({p,i})).filter(({p})=>(active==='All'||p.category===active)&&[p.title,p.category,p.year,p.description,...(p.tools||[])].join(' ').toLowerCase().includes(q));$('project-list').replaceChildren();$('count').textContent=list.length+' '+(list.length===1?'project':'projects');if(!list.length){$('project-list').append(el('div','empty','No matching projects. Try another search or category.'));return;}for(const {p,i} of list){const card=el('article','project');const top=el('div','project-top');top.append(el('span','project-code','PROJECT / '+String(i+1).padStart(2,'0')));if(p.demo)top.append(el('span','demo','EXAMPLE'));card.append(top,el('div','category',[p.category,p.year].filter(Boolean).join(' · ')),el('h3','',p.title),el('p','',p.description));const tags=el('div','tags');(p.tools||[]).forEach(t=>tags.append(el('span','tag',t)));card.append(tags);const links=el('div','project-links');add(links,link('View PDF ↗',p.pdf,true));add(links,link('PDF ↓',p.pdf,false,true));add(links,link('Word ↓',p.word,false,true));add(links,link('Source code ↗',p.code,true));if(!links.childElementCount)links.append(el('span','muted',p.demo?'Example — no report attached':'No public report attached'));card.append(links);$('project-list').append(card);}}
+render();
+</script>
+</body>
+</html>
